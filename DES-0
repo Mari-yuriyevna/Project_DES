@@ -102,7 +102,6 @@ void plain(char message0[321], int message1[2560], int blocks[40][64])
 
 	else
 	{
-		printf("[DEBUG] IF BRANCH, len=%d\n", len);
 		SetConsoleTextAttribute(GetStdHandle(STD_OUTPUT_HANDLE), 12);
 		printf("\n >> The character limit of 320 has been exceeded...bye...\n");
 	}
